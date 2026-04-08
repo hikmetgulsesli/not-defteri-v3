@@ -10,4 +10,4 @@ build/
 .setfarm-step-output.txt
 .vercel/
 .turbo/
-.cache/
+.cache/node_modules
