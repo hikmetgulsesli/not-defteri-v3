@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#dfe4ff",
+                        "secondary": "#909fb6",
+                        "surface-container-high": "#0b1d48",
+                        "on-primary-fixed-variant": "#595c5e",
+                        "tertiary-dim": "#6063ee",
+                        "secondary-dim": "#909fb6",
+                        "on-tertiary-fixed-variant": "#010028",
+                        "tertiary": "#9093ff",
+                        "surface-container-low": "#09122b",
+                        "on-error-container": "#ff9993",
+                        "outline": "#6073ad",
+                        "error": "#ee7d77",
+                        "surface-container-lowest": "#000000",
+                        "primary-fixed": "#e0e3e5",
+                        "primary-dim": "#b6b9bb",
+                        "inverse-primary": "#5c5f61",
+                        "on-tertiary-fixed": "#000000",
+                        "surface-container": "#0a1839",
+                        "surface": "#070d1f",
+                        "primary-container": "#444749",
+                        "on-tertiary": "#080079",
+                        "surface-variant": "#0a2257",
+                        "inverse-surface": "#faf8ff",
+                        "surface-dim": "#070d1f",
+                        "primary-fixed-dim": "#d2d5d7",
+                        "on-error": "#490106",
+                        "on-secondary": "#122133",
+                        "error-container": "#7f2927",
+                        "inverse-on-surface": "#4f5469",
+                        "secondary-container": "#2e3c50",
+                        "on-surface-variant": "#96a9e6",
+                        "on-secondary-fixed": "#324054",
+                        "surface-tint": "#c4c7c9",
+                        "on-primary": "#3d4142",
+                        "on-primary-container": "#ced1d2",
+                        "tertiary-container": "#7073ff",
+                        "on-background": "#dfe4ff",
+                        "secondary-fixed-dim": "#c7d5ee",
+                        "surface-container-highest": "#0a2257",
+                        "tertiary-fixed-dim": "#6366f1",
+                        "surface-bright": "#082768",
+                        "on-tertiary-container": "#000000",
+                        "tertiary-fixed": "#7073ff",
+                        "error-dim": "#bb5551",
+                        "background": "#070d1f",
+                        "secondary-fixed": "#d5e3fd",
+                        "on-secondary-container": "#b2c0d9",
+                        "outline-variant": "#32457c",
+                        "on-primary-fixed": "#3c4042",
+                        "on-secondary-fixed-variant": "#4e5c71",
+                        "primary": "#c4c7c9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #070d1f;
+            color: #dfe4ff;
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-tertiary/30 selection:text-white antialiased">
+<!-- SideNavBar Shell -->
+<aside class="h-screen w-64 flex flex-col fixed left-0 top-0 bg-slate-900 dark:bg-[#070d1f] font-['Manrope'] antialiased p-6 gap-8 z-50">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-gradient-to-br from-primary to-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-surface text-sm" style="font-variation-settings: 'FILL' 1;">edit_note</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight text-slate-100">Nocturnal Editor</h1>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-[10px] uppercase tracking-widest text-slate-500 font-bold mb-2 px-3">Kategoriler</p>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-500 hover:text-slate-300 transition-colors hover:bg-[#c4c7c9]/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]">work</span>
+<span class="text-sm">İş</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-500 hover:text-slate-300 transition-colors hover:bg-[#c4c7c9]/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span class="text-sm">Kişisel</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-500 hover:text-slate-300 transition-colors hover:bg-[#c4c7c9]/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+<span class="text-sm">Alışveriş</span>
+</a>
+</nav>
+</div>
+<button class="mt-4 flex items-center justify-center gap-2 bg-primary text-on-primary py-2.5 px-4 rounded-xl font-semibold text-sm hover:opacity-90 active:scale-95 duration-150 transition-all">
+<span class="material-symbols-outlined text-[18px]">add</span>
+            Yeni Not Oluştur
+        </button>
+<div class="mt-auto flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-500 hover:text-slate-300 transition-colors hover:bg-[#c4c7c9]/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span class="text-sm">Ayarlar</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-500 hover:text-slate-300 transition-colors hover:bg-[#c4c7c9]/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span class="text-sm">Çıkış</span>
+</a>
+</div>
+</aside>
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 bg-slate-950/80 backdrop-blur-xl flex items-center justify-between px-8 z-40">
+<div class="flex items-center bg-surface-container-low rounded-full px-4 py-1.5 w-96 focus-within:ring-1 focus-within:ring-[#9093ff]/30 transition-all">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm text-on-surface w-full placeholder:text-on-surface-variant/50" placeholder="Arşivde ara..." type="text"/>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center text-[#c4c7c9] hover:text-white transition-colors">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center text-[#c4c7c9] hover:text-white transition-colors relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-tertiary rounded-full"></span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden ml-2 bg-surface-container-high">
+<img alt="Profil Resmi" class="w-full h-full object-cover" data-alt="Close up portrait of a stylish person in a dark studio setting with soft moody blue rim lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKme4peJ1c1r5fPhLS8uMyD6YKXGQDL4DDubBPbzoMQOhPkk8A1X3GmCktViDJ-Jx8Ru6bmvsMDBniG49gM59B3DniqHuCl3CVY-0kPSI_QaeoU2ttS8Frdc5YnzWIFopybkp3v5_YN1AxSJYYP1wGBl9kZ3DZ4AKUaMSFo6oHH_p-ffUy6UBrUks_0RTTEOM-fLNrMvuXk3PnXDCEsuMNxt5TOSEaPLbs4de-kyxKUyMqudOdTMJhlXr4Xg8IPOYdZU4-7SuXJMDZ"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-64 pt-16 min-h-screen flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Background Aesthetic Elements -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-tertiary/5 blur-[120px] rounded-full pointer-events-none"></div>
+<div class="absolute bottom-0 right-0 w-96 h-96 bg-primary/5 blur-[100px] rounded-full pointer-events-none"></div>
+<!-- Empty State Container -->
+<div class="relative z-10 max-w-2xl w-full px-8 text-center flex flex-col items-center">
+<!-- Hero Illustration/Icon Section -->
+<div class="relative mb-12">
+<div class="w-48 h-48 bg-surface-container-low rounded-[2rem] flex items-center justify-center transform -rotate-3 shadow-2xl relative overflow-hidden">
+<!-- Texture/Glass effect inside the "card" icon -->
+<div class="absolute inset-0 bg-gradient-to-tr from-transparent via-tertiary/10 to-transparent"></div>
+<span class="material-symbols-outlined text-[84px] text-tertiary/20 absolute -bottom-4 -right-4 rotate-12" style="font-variation-settings: 'FILL' 1;">article</span>
+<span class="material-symbols-outlined text-[96px] text-primary transform rotate-6" style="font-variation-settings: 'FILL' 0; font-weight: 200;">edit_square</span>
+</div>
+<!-- Floating decorative chips -->
+<div class="absolute -top-4 -right-8 bg-surface-container-high/80 backdrop-blur-md px-4 py-2 rounded-full border border-outline-variant/20 transform rotate-12 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="text-[10px] font-semibold text-on-surface-variant uppercase tracking-tighter">İş Notları</span>
+</div>
+<div class="absolute -bottom-2 -left-12 bg-surface-container-high/80 backdrop-blur-md px-4 py-2 rounded-full border border-outline-variant/20 transform -rotate-6 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="text-[10px] font-semibold text-on-surface-variant uppercase tracking-tighter">Fikirler</span>
+</div>
+</div>
+<!-- Typography & Messaging -->
+<div class="space-y-4 mb-10">
+<h2 class="font-headline text-5xl font-extrabold tracking-tight text-on-surface">
+                    Zihniniz <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-tertiary">Sessizleşsin.</span>
+</h2>
+<p class="font-body text-on-surface-variant text-lg max-w-md mx-auto leading-relaxed">
+                    Arşiviniz henüz boş. İlk notunuzu ekleyerek dijital kütüphanenizi oluşturmaya hemen başlayın.
+                </p>
+</div>
+<!-- CTA Section -->
+<div class="flex flex-col sm:flex-row items-center gap-4">
+<button class="group flex items-center gap-3 bg-primary hover:bg-white text-on-primary px-8 py-4 rounded-xl font-bold transition-all duration-300 hover:shadow-[0_0_40px_-10px_rgba(196,199,201,0.4)] active:scale-95">
+<span class="material-symbols-outlined group-hover:rotate-12 transition-transform">add_circle</span>
+                    İlk Notunuzu Ekleyin
+                </button>
+<button class="flex items-center gap-2 px-6 py-4 text-on-surface-variant hover:text-white transition-colors font-semibold">
+<span class="material-symbols-outlined">auto_fix_high</span>
+                    Örnekleri Gör
+                </button>
+</div>
+<!-- Hint / Metadata Recessed -->
+<div class="mt-16 pt-8 flex items-center gap-8 border-t border-outline-variant/10">
+<div class="flex flex-col items-center">
+<span class="text-2xl font-bold font-headline text-on-surface">0</span>
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Not</span>
+</div>
+<div class="w-px h-8 bg-outline-variant/20"></div>
+<div class="flex flex-col items-center">
+<span class="text-2xl font-bold font-headline text-on-surface">0</span>
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Kategori</span>
+</div>
+<div class="w-px h-8 bg-outline-variant/20"></div>
+<div class="flex flex-col items-center">
+<span class="text-2xl font-bold font-headline text-on-surface">∞</span>
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Potansiyel</span>
+</div>
+</div>
+</div>
+<!-- Editorial Date Header - Asymmetric Placement -->
+<div class="absolute bottom-12 left-12 opacity-20 pointer-events-none">
+<p class="font-headline text-8xl font-black tracking-tighter uppercase select-none">
+                Ekim
+            </p>
+<p class="font-headline text-4xl font-light tracking-[1em] -mt-4 ml-2 select-none">
+                2023
+            </p>
+</div>
+</main>
+</body></html>

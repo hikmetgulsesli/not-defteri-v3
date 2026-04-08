@@ -1,0 +1,31 @@
+# not-defteri-v3
+## 1 Genel
+Proje: not-defteri-v3 Platform: Web SPA. Not defteri. Not ekle sil duzenle, localStorage sakla. 3 kategori: is, kisisel, alisveris. Arama kutusu. Koyu tema minimal. Bonus: theme toggle (acik/koyu), settings (tema + kategori yonetimi + gecmis temizleme), export/import JSON.
+## 2 Ozellikler
+1 Not CRUD Ekle sil duzenle notlar
+2 Kategoriler 3 kategori: is kisisel alisveris
+3 Arama Not basligina gore arama
+4 Koyu Tema slate-950
+5 Theme Toggle Acik/Koyu gecis
+6 Settings Tema kategori yonetimi gecmis temizleme
+7 Export/Import JSON veri disa aktarma aktarma
+## 3 Ekranlar
+| # Ekran Tur Aciklama |
+|---|---|
+| 1 Ana Liste list-view Not listesi arama filtre kategori |
+| 2 Not Formu form-view Olusturma duzenleme |
+| 3 Ayarlar settings Tema kategori gecmis export import |
+| 4 Bos Durum empty-state Liste bos |
+| 5 Yukleme loading Skeleton |
+| 6 Hata error API hatasi |
+
+Generate a SEPARATE screen design for EVERY page, view, modal, dialog, tab panel, and settings screen described in this PRD. Do NOT skip ANY screen — even if it seems minor.
+
+MANDATORY SCREENS:
+- If the PRD mentions "settings" or "ayarlar" → generate a Settings screen
+- If the PRD mentions tabs or bottom navigation → generate EACH tab view as a separate screen
+- If the PRD mentions modals (statistics, help, share, confirmation) → generate each as a separate screen
+- If the PRD mentions error states, empty states, loading states → generate those too
+- Generate at least as many screens as there are distinct views/pages/modals in the PRD
+
+All visible text must be in Turkish. Use a dark, modern theme.

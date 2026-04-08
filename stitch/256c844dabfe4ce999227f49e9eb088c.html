@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#c7d5ee",
+                    "surface-container-highest": "#0a2257",
+                    "tertiary-container": "#7073ff",
+                    "on-primary-container": "#ced1d2",
+                    "on-background": "#dfe4ff",
+                    "on-primary": "#3d4142",
+                    "on-surface-variant": "#96a9e6",
+                    "on-secondary-fixed": "#324054",
+                    "surface-tint": "#c4c7c9",
+                    "on-secondary": "#122133",
+                    "error-container": "#7f2927",
+                    "inverse-on-surface": "#4f5469",
+                    "secondary-container": "#2e3c50",
+                    "primary-fixed-dim": "#d2d5d7",
+                    "on-error": "#490106",
+                    "on-secondary-fixed-variant": "#4e5c71",
+                    "primary": "#c4c7c9",
+                    "outline-variant": "#32457c",
+                    "on-primary-fixed": "#3c4042",
+                    "secondary-fixed": "#d5e3fd",
+                    "background": "#070d1f",
+                    "on-secondary-container": "#b2c0d9",
+                    "tertiary-fixed": "#7073ff",
+                    "error-dim": "#bb5551",
+                    "tertiary-fixed-dim": "#6366f1",
+                    "surface-bright": "#082768",
+                    "on-tertiary-container": "#000000",
+                    "primary-fixed": "#e0e3e5",
+                    "surface-container-lowest": "#000000",
+                    "on-error-container": "#ff9993",
+                    "outline": "#6073ad",
+                    "error": "#ee7d77",
+                    "tertiary": "#9093ff",
+                    "surface-container-low": "#09122b",
+                    "on-tertiary-fixed-variant": "#010028",
+                    "secondary-dim": "#909fb6",
+                    "secondary": "#909fb6",
+                    "on-surface": "#dfe4ff",
+                    "surface-container-high": "#0b1d48",
+                    "on-primary-fixed-variant": "#595c5e",
+                    "tertiary-dim": "#6063ee",
+                    "inverse-surface": "#faf8ff",
+                    "surface-dim": "#070d1f",
+                    "surface-variant": "#0a2257",
+                    "on-tertiary": "#080079",
+                    "surface": "#070d1f",
+                    "primary-container": "#444749",
+                    "inverse-primary": "#5c5f61",
+                    "surface-container": "#0a1839",
+                    "on-tertiary-fixed": "#000000",
+                    "primary-dim": "#b6b9bb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(10, 24, 57, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .tonal-shift-no-borders {
+            background-color: rgba(15, 23, 42, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Subtle Background Texture -->
+<div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+<div class="absolute -top-[10%] -left-[10%] w-[40%] h-[40%] bg-tertiary/10 blur-[120px] rounded-full"></div>
+<div class="absolute -bottom-[10%] -right-[10%] w-[40%] h-[40%] bg-surface-container-highest/30 blur-[120px] rounded-full"></div>
+</div>
+<!-- Navigation Shell Suppressed as per Task Intent (Error Page is a Task-Focused departure) -->
+<main class="relative z-10 w-full max-w-2xl px-6 py-12">
+<div class="glass-panel p-8 md:p-12 rounded-xl flex flex-col items-center text-center space-y-8">
+<!-- Error Icon Section -->
+<div class="relative">
+<div class="absolute inset-0 bg-error/20 blur-3xl rounded-full scale-150"></div>
+<div class="w-20 h-20 bg-surface-container-highest rounded-full flex items-center justify-center relative border border-error/20">
+<span class="material-symbols-outlined text-error text-5xl" data-icon="error">error</span>
+</div>
+</div>
+<!-- Header Content -->
+<div class="space-y-4">
+<h1 class="font-headline text-3xl md:text-4xl font-extrabold tracking-tighter text-on-surface">
+                    Bir hata oluştu
+                </h1>
+<p class="font-body text-on-surface-variant max-w-md mx-auto text-lg leading-relaxed">
+                    İstediğiniz işlemi şu an gerçekleştiremiyoruz. Lütfen bağlantınızı kontrol edip tekrar deneyin.
+                </p>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col md:flex-row gap-4 w-full justify-center pt-4">
+<button class="bg-primary text-on-primary font-label font-semibold px-8 py-3.5 rounded-xl transition-all hover:opacity-90 active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]" data-icon="refresh">refresh</span>
+                    Tekrar Dene
+                </button>
+<button class="bg-secondary-container text-on-secondary-container font-label font-semibold px-8 py-3.5 rounded-xl transition-all hover:bg-surface-container-highest active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]" data-icon="support_agent">support_agent</span>
+                    Destek Al
+                </button>
+</div>
+<!-- Technical Details Bento-ish section -->
+<div class="w-full grid grid-cols-1 md:grid-cols-2 gap-px bg-outline-variant/10 rounded-xl overflow-hidden mt-8">
+<!-- Error Code -->
+<div class="bg-surface-container-low p-5 flex flex-col items-start text-left">
+<span class="text-[10px] font-bold tracking-[0.2em] text-on-surface-variant uppercase mb-2">Hata Kodu</span>
+<span class="font-mono text-tertiary-dim text-sm tracking-tight">ERR_CONNECTION_TIMEOUT_09X</span>
+</div>
+<!-- Timestamp -->
+<div class="bg-surface-container-low p-5 flex flex-col items-start text-left">
+<span class="text-[10px] font-bold tracking-[0.2em] text-on-surface-variant uppercase mb-2">Zaman Damgası</span>
+<span class="font-mono text-on-surface text-sm tracking-tight">2023-11-24 14:02:45.012 UTC</span>
+</div>
+<!-- System Status -->
+<div class="bg-surface-container-low p-5 md:col-span-2 flex flex-col items-start text-left">
+<span class="text-[10px] font-bold tracking-[0.2em] text-on-surface-variant uppercase mb-2">Sistem Durumu</span>
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-error animate-pulse"></div>
+<span class="text-sm font-medium text-on-surface-variant">API Sunucusu Yanıt Vermiyor</span>
+</div>
+</div>
+</div>
+<!-- Footer Logo Link (Returning to home) -->
+<div class="pt-6">
+<a class="inline-flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_back">arrow_back</span>
+<span class="font-headline font-bold text-sm tracking-tight">The Nocturnal Editor'a Dön</span>
+</a>
+</div>
+</div>
+<!-- Visual Aesthetic Decor -->
+<div class="mt-12 opacity-30 flex justify-center">
+<div class="h-[1px] w-32 bg-gradient-to-r from-transparent via-outline-variant to-transparent"></div>
+</div>
+</main>
+<!-- Contextual Status Bar (Mobile-ish feel) -->
+<div class="fixed bottom-8 left-0 right-0 flex justify-center pointer-events-none">
+<div class="bg-surface-container-highest/50 border border-outline-variant/10 px-4 py-2 rounded-full backdrop-blur-md">
+<p class="text-[11px] font-label font-medium text-on-surface-variant tracking-wider">NOCTURNAL_CORE_VER: 2.4.0-STABLE</p>
+</div>
+</div>
+</body></html>

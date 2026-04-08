@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#dfe4ff",
+                    "secondary": "#909fb6",
+                    "surface-container-high": "#0b1d48",
+                    "on-primary-fixed-variant": "#595c5e",
+                    "tertiary-dim": "#6063ee",
+                    "secondary-dim": "#909fb6",
+                    "on-tertiary-fixed-variant": "#010028",
+                    "tertiary": "#9093ff",
+                    "surface-container-low": "#09122b",
+                    "on-error-container": "#ff9993",
+                    "outline": "#6073ad",
+                    "error": "#ee7d77",
+                    "surface-container-lowest": "#000000",
+                    "primary-fixed": "#e0e3e5",
+                    "primary-dim": "#b6b9bb",
+                    "inverse-primary": "#5c5f61",
+                    "on-tertiary-fixed": "#000000",
+                    "surface-container": "#0a1839",
+                    "surface": "#070d1f",
+                    "primary-container": "#444749",
+                    "on-tertiary": "#080079",
+                    "surface-variant": "#0a2257",
+                    "inverse-surface": "#faf8ff",
+                    "surface-dim": "#070d1f",
+                    "primary-fixed-dim": "#d2d5d7",
+                    "on-error": "#490106",
+                    "on-secondary": "#122133",
+                    "error-container": "#7f2927",
+                    "inverse-on-surface": "#4f5469",
+                    "secondary-container": "#2e3c50",
+                    "on-surface-variant": "#96a9e6",
+                    "on-secondary-fixed": "#324054",
+                    "surface-tint": "#c4c7c9",
+                    "on-primary": "#3d4142",
+                    "on-primary-container": "#ced1d2",
+                    "tertiary-container": "#7073ff",
+                    "on-background": "#dfe4ff",
+                    "secondary-fixed-dim": "#c7d5ee",
+                    "surface-container-highest": "#0a2257",
+                    "tertiary-fixed-dim": "#6366f1",
+                    "surface-bright": "#082768",
+                    "on-tertiary-container": "#000000",
+                    "tertiary-fixed": "#7073ff",
+                    "error-dim": "#bb5551",
+                    "background": "#070d1f",
+                    "secondary-fixed": "#d5e3fd",
+                    "on-secondary-container": "#b2c0d9",
+                    "outline-variant": "#32457c",
+                    "on-primary-fixed": "#3c4042",
+                    "on-secondary-fixed-variant": "#4e5c71",
+                    "primary": "#c4c7c9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #070d1f;
+            color: #dfe4ff;
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-tertiary/30">
+<!-- SideNavBar (Shared Component) -->
+<aside class="h-screen w-64 flex-col fixed left-0 top-0 bg-slate-900 dark:bg-[#070d1f] flex flex-col p-6 gap-8 font-['Manrope'] antialiased z-50">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-gradient-to-br from-tertiary to-surface-container-highest flex items-center justify-center shadow-lg shadow-tertiary/10">
+<span class="material-symbols-outlined text-surface" data-icon="edit_note">edit_note</span>
+</div>
+<div>
+<h1 class="text-xl font-bold tracking-tight text-slate-100">Nocturnal Editor</h1>
+<p class="text-xs text-slate-500">Dijital Arşiv</p>
+</div>
+</div>
+<button class="w-full py-3 px-4 rounded-xl bg-primary text-on-primary font-bold flex items-center justify-center gap-2 hover:opacity-90 transition-all active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+            Yeni Not Oluştur
+        </button>
+<nav class="flex flex-col gap-2 flex-grow">
+<!-- Active Navigation State: İş (as per semantic context) -->
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-[#c4c7c9] font-semibold border-r-2 border-[#9093ff] bg-[#c4c7c9]/5 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="work" data-weight="fill" style="font-variation-settings: 'FILL' 1;">work</span>
+<span>İş</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-500 hover:text-slate-300 transition-colors hover:bg-[#c4c7c9]/10" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span>Kişisel</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-500 hover:text-slate-300 transition-colors hover:bg-[#c4c7c9]/10" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span>Alışveriş</span>
+</a>
+</nav>
+<div class="flex flex-col gap-2 mt-auto pt-6 border-t border-outline-variant/10">
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 hover:text-slate-300 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Ayarlar</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 hover:text-slate-300 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span>Çıkış</span>
+</a>
+</div>
+</aside>
+<!-- TopNavBar (Shared Component) -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 bg-slate-950/80 backdrop-blur-xl flex items-center justify-between px-8 z-40 font-['Inter'] text-sm text-[#c4c7c9]">
+<div class="flex items-center bg-surface-container-low px-4 py-2 rounded-full w-96 transition-all focus-within:ring-1 focus-within:ring-[#9093ff]/30">
+<span class="material-symbols-outlined text-on-surface-variant text-lg mr-2" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm text-on-surface w-full placeholder:text-on-surface-variant" placeholder="Notlarda ara..." type="text"/>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+<button class="p-2 hover:text-white transition-colors relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-tertiary rounded-full"></span>
+</button>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden border border-outline-variant/20">
+<img alt="Profil Resmi" class="w-full h-full object-cover" data-alt="Close up portrait of a thoughtful man in soft dramatic indoor lighting with subtle shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvfaOuzl9HZRjoucgJ2WScgkZYYjP3r3YxzJ3c0u0q6FxJZmC1bUdZXf-upI3iRcVzYp-F0KX2L_x0qKqztBzxDCb4lGCj219zfrIet6O5htShMTOyspTJJqw-ltyi4wWAV5NRPtjqGihF8ysd0UCbpFqOOQxzKLmnJXY-ROCr9lydOKkWOsvSPPw08uJWyxU-QWYxhkyuXVIJ8CruWB7LX71vkj-fb3Ot-FlGjxx43wsUECjjnGheUqlq6OY9xYHawH4oKpa2NDK_"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-64 pt-24 px-8 pb-12 min-h-screen">
+<header class="mb-10 flex items-end justify-between">
+<div>
+<h2 class="font-headline text-5xl font-extrabold tracking-tight text-primary mb-2">Arşiv</h2>
+<p class="text-on-surface-variant font-label">Bugün 12 aktif notun var.</p>
+</div>
+<div class="flex gap-2">
+<button class="px-6 py-2 rounded-full bg-tertiary-container text-white font-semibold text-sm flex items-center gap-2 hover:brightness-110 transition-all">
+<span class="w-2 h-2 bg-white rounded-full"></span>
+                    İş
+                </button>
+<button class="px-6 py-2 rounded-full bg-secondary-container text-on-secondary-container font-semibold text-sm hover:bg-surface-container-high transition-all">
+                    Kişisel
+                </button>
+<button class="px-6 py-2 rounded-full bg-surface-container-low border border-outline-variant/30 text-on-surface-variant font-semibold text-sm hover:bg-surface-container-high transition-all">
+                    Tümü
+                </button>
+</div>
+</header>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-12 gap-6">
+<!-- Featured Large Note -->
+<div class="col-span-8 group relative rounded-2xl bg-surface-container-high p-8 flex flex-col justify-between min-h-[340px] hover:bg-surface-container-highest transition-all duration-500 overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-tertiary/5 blur-3xl -mr-20 -mt-20 group-hover:bg-tertiary/10 transition-colors"></div>
+<div>
+<div class="flex items-center gap-2 mb-6">
+<span class="px-3 py-1 rounded-full text-[10px] uppercase font-bold tracking-widest bg-tertiary/20 text-tertiary">İŞ</span>
+<span class="text-xs text-on-surface-variant">4 saat önce</span>
+</div>
+<h3 class="text-3xl font-headline font-bold text-on-surface leading-tight mb-4">Yeni Proje: Q4 Tasarım Sistemleri Revizyonu</h3>
+<p class="text-on-secondary-container leading-relaxed max-w-xl">
+                        Tüm bileşenlerin dark-mode uyumluluğunu test etmek için bir kontrol listesi oluşturulmalı. Gece çalışması için özel tonlar ve kontrast oranları (WCAG 2.1) baz alınarak yeniden düzenlenecek.
+                    </p>
+</div>
+<div class="flex items-center justify-between mt-8">
+<div class="flex -space-x-3">
+<img class="w-8 h-8 rounded-full border-2 border-surface" data-alt="Portrait of a woman with a confident smile in natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeiw3C5OAQWnZ_4n2kXvbGMV8SLeSKwns31xLSehXLlS3GZXXZ5xsqkyOc2RIX-CDxUT_2rQSh2g6bJeIyGLgEuqAohAYu569y1vs7R92RhAb5_pASK3Ou87WPB8EA5BeEQXSRMsZDG0bp31ZXR734mIzXWbitWoaGDMWQo1MzibazwpyBHuqtLhUbWAT3NC7_wMK1mas9nThEShFjYTP_Zw3itLbS2J-lQvOcb2uvbr9kafeaYDzeZkCwyENtzHKW3crmeQ6YttG5"/>
+<img class="w-8 h-8 rounded-full border-2 border-surface" data-alt="Portrait of a young man with glasses in studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmAcDORvcz-xKo1H-vNx0Q-1PmHFMIIqafEmCf-GkhR2VNzGc37p-f-ewOcSzLEuhTXGHy-qhr17rB68UZw_lWd8T3zidCSciINsXAeN1lhHXnXkeZTJXTP7yxGrHrv5PYX1EYNw936L2KQbyBoTWDw5XRdOciTtHFFzUfVeppMZmGps9VB2GF_KZpia-hIHLoiNe7lsI1qkCGvO7mg53fjubElXXdwNgrQtHY-UbxPd-j_G4F0Akn0-hA6hVLgMApJolZH93R710n"/>
+<div class="w-8 h-8 rounded-full border-2 border-surface bg-surface-container flex items-center justify-center text-[10px] text-primary">+2</div>
+</div>
+<span class="material-symbols-outlined text-primary-dim group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Small Note 1 -->
+<div class="col-span-4 bg-surface-container-low rounded-2xl p-6 flex flex-col hover:bg-surface-container transition-all duration-300">
+<div class="flex items-center gap-2 mb-4">
+<span class="px-3 py-1 rounded-full text-[10px] uppercase font-bold tracking-widest bg-secondary-container text-on-secondary-container">ALİŞVERİŞ</span>
+</div>
+<h4 class="text-xl font-headline font-semibold text-on-surface mb-2">Haftalık İhtiyaçlar</h4>
+<ul class="space-y-2 mt-4">
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="w-4 h-4 rounded border border-outline-variant flex items-center justify-center"><span class="material-symbols-outlined text-[12px]" data-icon="check">check</span></span>
+                        Kahve çekirdekleri (Dark Roast)
+                    </li>
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="w-4 h-4 rounded border border-outline-variant"></span>
+                        Moleskine defter (A5)
+                    </li>
+<li class="flex items-center gap-3 text-sm text-on-surface-variant line-through opacity-40">
+<span class="w-4 h-4 rounded bg-tertiary flex items-center justify-center text-surface"><span class="material-symbols-outlined text-[12px]" data-icon="check">check</span></span>
+                        Type-C Kablo
+                    </li>
+</ul>
+</div>
+<!-- Medium Note 1 -->
+<div class="col-span-4 bg-surface-container p-6 rounded-2xl flex flex-col hover:brightness-110 transition-all cursor-pointer">
+<div class="flex justify-between items-start mb-6">
+<span class="px-3 py-1 rounded-full text-[10px] uppercase font-bold tracking-widest bg-primary-container text-on-primary-container">KİŞİSEL</span>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="push_pin" data-weight="fill" style="font-variation-settings: 'FILL' 1;">push_pin</span>
+</div>
+<h4 class="text-xl font-headline font-semibold text-on-surface mb-3">Sabah Rutini &amp; Meditasyon</h4>
+<p class="text-sm text-on-surface-variant line-clamp-3 leading-relaxed">
+                    06:00 Uyanış. Işıklandırmayı düşük tutarak 20 dakika sessizlik. Ardından günlük tutma seansı.
+                </p>
+<div class="mt-auto pt-6 text-[10px] text-on-primary-fixed-variant font-bold tracking-tighter">GÜNCELLENDİ: DÜN 22:45</div>
+</div>
+<!-- Image Note Card -->
+<div class="col-span-8 bg-surface-container-high rounded-2xl overflow-hidden group">
+<div class="flex h-full">
+<div class="w-1/2 p-8 flex flex-col justify-center">
+<span class="px-3 py-1 rounded-full text-[10px] uppercase font-bold tracking-widest bg-tertiary/20 text-tertiary inline-block mb-4 w-fit">REFERANS</span>
+<h4 class="text-2xl font-headline font-bold text-on-surface mb-4">Gece Fotoğrafçılığı Moodboard</h4>
+<p class="text-sm text-on-secondary-container leading-relaxed">
+                            Uzun pozlama teknikleri ve şehir ışıklarının camdaki yansımaları üzerine çalışmalar. Siyah beyaz kontrastın derinliği.
+                        </p>
+</div>
+<div class="w-1/2 overflow-hidden relative">
+<img alt="Şehir Işıkları" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Nocturnal cityscape at night with neon signs and blurred motion of city lights reflected in wet asphalt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABbQ8HXEjaP7JQb40JFQ_lSbQ1DGWHkToM5s3FVDOG_5C_O3Cxa1fQcb1qZ-JHNYdRwkx6gPLlKFI7gdgJLIXZ2axrwr0zvPGYPil25eVqMXWHLMk65LNgXDryKr9Lvf7boLavIz1c8tAXdQQ5Y5ZYWABj28Q8fjglH0opnhlPPnXIN4iV06LVmzEj_JC89AM_ehWtK77zUfRmocWp0RGN2IDfTC-QTauQyS6F8HcCUuCQxmNma0wq9PJdf8c-W1dfENhVxwXCVk-m"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-high via-transparent to-transparent"></div>
+</div>
+</div>
+</div>
+<!-- Minimal Note List Section -->
+<div class="col-span-12 mt-4">
+<h5 class="text-xs font-bold text-on-surface-variant uppercase tracking-[0.2em] mb-6">Önceki Haftadan Kalanlar</h5>
+<div class="flex flex-col gap-3">
+<div class="group flex items-center justify-between p-4 bg-surface rounded-xl hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<span class="text-on-surface font-medium">Banka İşlemleri ve EFT</span>
+<span class="text-xs text-on-surface-variant/50">— Finansal yönetim için excel tablosunu güncelle</span>
+</div>
+<div class="flex items-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-xs text-on-surface-variant">12 Haz</span>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="more_horiz">more_horiz</button>
+</div>
+</div>
+<div class="group flex items-center justify-between p-4 bg-surface rounded-xl hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-2 h-2 rounded-full bg-tertiary"></div>
+<span class="text-on-surface font-medium">Yeni Blog Yazısı Taslağı</span>
+<span class="text-xs text-on-surface-variant/50">— "Gece Çalışmanın Psikolojisi" üzerine bir inceleme</span>
+</div>
+<div class="flex items-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-xs text-on-surface-variant">10 Haz</span>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="more_horiz">more_horiz</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Contextual Floating Action Button -->
+<button class="fixed bottom-8 right-8 w-14 h-14 rounded-full bg-tertiary text-on-tertiary shadow-2xl shadow-tertiary/20 flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-50">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+</button>
+</body></html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#c7d5ee",
+                    "surface-container-highest": "#0a2257",
+                    "tertiary-container": "#7073ff",
+                    "on-primary-container": "#ced1d2",
+                    "on-background": "#dfe4ff",
+                    "on-primary": "#3d4142",
+                    "on-surface-variant": "#96a9e6",
+                    "on-secondary-fixed": "#324054",
+                    "surface-tint": "#c4c7c9",
+                    "on-secondary": "#122133",
+                    "error-container": "#7f2927",
+                    "inverse-on-surface": "#4f5469",
+                    "secondary-container": "#2e3c50",
+                    "primary-fixed-dim": "#d2d5d7",
+                    "on-error": "#490106",
+                    "on-secondary-fixed-variant": "#4e5c71",
+                    "primary": "#c4c7c9",
+                    "outline-variant": "#32457c",
+                    "on-primary-fixed": "#3c4042",
+                    "secondary-fixed": "#d5e3fd",
+                    "background": "#070d1f",
+                    "on-secondary-container": "#b2c0d9",
+                    "tertiary-fixed": "#7073ff",
+                    "error-dim": "#bb5551",
+                    "tertiary-fixed-dim": "#6366f1",
+                    "surface-bright": "#082768",
+                    "on-tertiary-container": "#000000",
+                    "primary-fixed": "#e0e3e5",
+                    "surface-container-lowest": "#000000",
+                    "on-error-container": "#ff9993",
+                    "outline": "#6073ad",
+                    "error": "#ee7d77",
+                    "tertiary": "#9093ff",
+                    "surface-container-low": "#09122b",
+                    "on-tertiary-fixed-variant": "#010028",
+                    "secondary-dim": "#909fb6",
+                    "secondary": "#909fb6",
+                    "on-surface": "#dfe4ff",
+                    "surface-container-high": "#0b1d48",
+                    "on-primary-fixed-variant": "#595c5e",
+                    "tertiary-dim": "#6063ee",
+                    "inverse-surface": "#faf8ff",
+                    "surface-dim": "#070d1f",
+                    "surface-variant": "#0a2257",
+                    "on-tertiary": "#080079",
+                    "surface": "#070d1f",
+                    "primary-container": "#444749",
+                    "inverse-primary": "#5c5f61",
+                    "surface-container": "#0a1839",
+                    "on-tertiary-fixed": "#000000",
+                    "primary-dim": "#b6b9bb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": [
+                            "Manrope"
+                    ],
+                    "body": [
+                            "Inter"
+                    ],
+                    "label": [
+                            "Inter"
+                    ]
+          }
+        },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift-no-borders {
+            border: none !important;
+        }
+        .glass-panel {
+            backdrop-filter: blur(20px);
+            background: rgba(10, 24, 57, 0.8);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-tertiary/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-xl flex justify-between items-center px-6 h-16 tonal-shift-no-borders bg-slate-900/40">
+<div class="flex items-center gap-4">
+<span class="text-xl font-bold tracking-tighter text-slate-100 font-headline">The Nocturnal Editor</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex items-center gap-4 text-slate-400 font-manrope text-sm tracking-tight">
+<span class="hover:bg-slate-800/50 transition-colors duration-300 px-3 py-1 rounded cursor-pointer">İş</span>
+<span class="hover:bg-slate-800/50 transition-colors duration-300 px-3 py-1 rounded cursor-pointer">Kişisel</span>
+<span class="text-slate-100 font-semibold px-3 py-1 rounded cursor-pointer">Ayarlar</span>
+</div>
+<div class="flex items-center gap-3">
+<button class="material-symbols-outlined text-slate-200 hover:bg-slate-800/50 p-2 rounded-full transition-transform scale-95 duration-300">dark_mode</button>
+<button class="material-symbols-outlined text-slate-200 hover:bg-slate-800/50 p-2 rounded-full transition-transform scale-95 duration-300">notifications</button>
+<button class="material-symbols-outlined text-slate-200 hover:bg-slate-800/50 p-2 rounded-full transition-transform scale-95 duration-300">account_circle</button>
+</div>
+</div>
+</header>
+<div class="flex min-h-screen pt-16">
+<!-- SideNavBar -->
+<aside class="hidden md:flex flex-col h-[calc(100vh-64px)] w-64 bg-slate-950 py-8 px-4 border-r border-slate-900/30 sticky top-16">
+<div class="mb-8 px-4">
+<h2 class="font-manrope text-lg font-black text-slate-100">Nocturnal Editor</h2>
+<p class="text-xs text-slate-500 font-medium">Premium Workspace</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 text-slate-500 hover:text-slate-300 py-2 px-4 hover:bg-slate-900/80 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined text-lg">work</span>
+<span class="font-inter text-sm font-medium">İş</span>
+</a>
+<a class="flex items-center gap-3 text-slate-500 hover:text-slate-300 py-2 px-4 hover:bg-slate-900/80 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined text-lg">person</span>
+<span class="font-inter text-sm font-medium">Kişisel</span>
+</a>
+<a class="flex items-center gap-3 text-slate-500 hover:text-slate-300 py-2 px-4 hover:bg-slate-900/80 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined text-lg">shopping_cart</span>
+<span class="font-inter text-sm font-medium">Alışveriş</span>
+</a>
+</nav>
+<div class="mt-auto space-y-1 border-t border-slate-900/50 pt-4">
+<a class="flex items-center gap-3 text-slate-100 bg-slate-900 rounded-lg py-2 px-4 transition-all" href="#">
+<span class="material-symbols-outlined text-lg">settings</span>
+<span class="font-inter text-sm font-medium">Ayarlar</span>
+</a>
+<a class="flex items-center gap-3 text-slate-500 hover:text-slate-300 py-2 px-4 hover:bg-slate-900/80 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined text-lg">logout</span>
+<span class="font-inter text-sm font-medium">Çıkış</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 bg-surface min-h-full px-6 py-12 md:px-16 lg:px-24">
+<header class="mb-12">
+<h1 class="text-5xl font-headline font-extrabold tracking-tight text-primary mb-2">Ayarlar</h1>
+<p class="text-on-surface-variant font-body">Çalışma alanınızı ve veri tercihlerinizi kişiselleştirin.</p>
+</header>
+<!-- Bento Grid Settings Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Appearance Card -->
+<section class="lg:col-span-7 bg-surface-container-high rounded-xl p-8 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-tertiary">palette</span>
+<h3 class="text-xl font-headline font-bold text-on-surface">Görünüm</h3>
+</div>
+<p class="text-on-surface-variant text-sm mb-8">Editörün görsel temasını günün saatine veya tercihinize göre ayarlayın.</p>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex flex-col items-center gap-3 p-6 rounded-lg bg-surface-container-low hover:bg-surface-container transition-all group border border-transparent hover:border-outline-variant/30">
+<div class="w-full aspect-video bg-slate-200 rounded-md shadow-inner flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-800">light_mode</span>
+</div>
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-primary">Açık Tema</span>
+</button>
+<button class="flex flex-col items-center gap-3 p-6 rounded-lg bg-surface-container-highest transition-all group border border-tertiary/40">
+<div class="w-full aspect-video bg-slate-950 rounded-md shadow-inner flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">dark_mode</span>
+</div>
+<span class="text-sm font-medium text-primary">Koyu Tema (Aktif)</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Cloud Status Card -->
+<section class="lg:col-span-5 bg-surface-container-high rounded-xl p-8 flex flex-col">
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">cloud_done</span>
+<h3 class="text-xl font-headline font-bold text-on-surface">Bulut Durumu</h3>
+</div>
+<span class="text-[10px] uppercase tracking-widest bg-tertiary/20 text-tertiary px-2 py-1 rounded-full font-bold">Senkronize</span>
+</div>
+<div class="flex-1 flex flex-col justify-center">
+<div class="flex justify-between items-end mb-2">
+<span class="text-sm text-on-surface-variant">Depolama Alanı</span>
+<span class="text-sm font-mono text-primary">1.2 GB / 5.0 GB</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-[24%] rounded-full shadow-[0_0_8px_rgba(144,147,255,0.4)]"></div>
+</div>
+<p class="text-xs text-on-surface-variant mt-4 leading-relaxed italic">Son senkronizasyon: 2 dakika önce. Tüm verileriniz uçtan uca şifrelenmiştir.</p>
+</div>
+<button class="mt-8 w-full py-3 bg-secondary-container text-on-secondary-container rounded-lg font-medium hover:bg-slate-800 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">sync</span>
+                        Şimdi Senkronize Et
+                    </button>
+</section>
+<!-- Category Management -->
+<section class="lg:col-span-12 bg-surface-container-high rounded-xl p-8">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">label</span>
+<h3 class="text-xl font-headline font-bold text-on-surface">Kategori Yönetimi</h3>
+</div>
+<button class="px-6 py-2 bg-primary text-on-primary rounded-lg font-bold text-sm hover:opacity-90 transition-opacity flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">add</span>
+                            Yeni Kategori Ekle
+                        </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- Category Item -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-lg hover:bg-surface-container transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-3 h-3 rounded-full bg-tertiary"></div>
+<span class="font-medium text-on-surface">İş</span>
+</div>
+<div class="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="material-symbols-outlined text-sm p-1.5 hover:bg-surface-container-highest rounded-md">edit</button>
+<button class="material-symbols-outlined text-sm p-1.5 hover:bg-error-container/30 text-error rounded-md">delete</button>
+</div>
+</div>
+<!-- Category Item -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-lg hover:bg-surface-container transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-3 h-3 rounded-full bg-secondary"></div>
+<span class="font-medium text-on-surface">Kişisel</span>
+</div>
+<div class="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="material-symbols-outlined text-sm p-1.5 hover:bg-surface-container-highest rounded-md">edit</button>
+<button class="material-symbols-outlined text-sm p-1.5 hover:bg-error-container/30 text-error rounded-md">delete</button>
+</div>
+</div>
+<!-- Category Item -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-lg hover:bg-surface-container transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-3 h-3 rounded-full bg-primary"></div>
+<span class="font-medium text-on-surface">Alışveriş</span>
+</div>
+<div class="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="material-symbols-outlined text-sm p-1.5 hover:bg-surface-container-highest rounded-md">edit</button>
+<button class="material-symbols-outlined text-sm p-1.5 hover:bg-error-container/30 text-error rounded-md">delete</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Data & Privacy -->
+<section class="lg:col-span-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-surface-container-high rounded-xl p-8">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-on-surface-variant">database</span>
+<h3 class="text-xl font-headline font-bold text-on-surface">Veri İşlemleri</h3>
+</div>
+<p class="text-sm text-on-surface-variant mb-6">Notlarınızı JSON formatında dışa aktarın veya mevcut bir yedeği sisteme yükleyin.</p>
+<div class="flex flex-wrap gap-4">
+<button class="flex-1 px-4 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg hover:bg-surface-container transition-colors flex items-center justify-center gap-2 font-medium">
+<span class="material-symbols-outlined text-lg">download</span>
+                                Veriyi Dışa Aktar
+                            </button>
+<button class="flex-1 px-4 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg hover:bg-surface-container transition-colors flex items-center justify-center gap-2 font-medium">
+<span class="material-symbols-outlined text-lg">upload</span>
+                                Veriyi İçe Aktar
+                            </button>
+</div>
+</div>
+<div class="bg-surface-container-high rounded-xl p-8 border border-error-container/10">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-error">auto_delete</span>
+<h3 class="text-xl font-headline font-bold text-on-surface">Tehlikeli Alan</h3>
+</div>
+<p class="text-sm text-on-surface-variant mb-6">Bu işlemler geri alınamaz. Lütfen dikkatli devam edin.</p>
+<button class="w-full px-4 py-3 bg-error-container/20 text-error-dim border border-error-container/40 rounded-lg hover:bg-error-container/30 transition-colors flex items-center justify-center gap-2 font-bold">
+<span class="material-symbols-outlined text-lg">history_toggle_off</span>
+                            Düzenleme Geçmişini Temizle
+                        </button>
+</div>
+</section>
+</div>
+</main>
+</div>
+<!-- Mobile Bottom Navigation Shell -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 h-16 bg-slate-950/90 backdrop-blur-lg flex justify-around items-center px-4 z-50 tonal-shift-no-borders bg-slate-900/40">
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">work</span>
+<span class="text-[10px] font-medium">İş</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Kişisel</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-100" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="text-[10px] font-bold">Ayarlar</span>
+</a>
+</nav>
+</body></html>

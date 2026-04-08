@@ -1,0 +1,56 @@
+#root {
+  max-width: 128px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .app-logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.app-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+}
+
+.app-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+.app-logo[alt] {
+  height: 40vmin;
+}
+
+header > p {
+  font-size: calc(10px + 2vmin);
+}
+
+header > p > button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.5em 1em;
+  font-size: calc(10px + 2vmin);
+  background: #1a1a2e;
+  color: #fff;
+  cursor: pointer;
+}
+
+.read-the-docs {
+  color: #888;
+}
